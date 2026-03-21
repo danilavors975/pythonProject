@@ -5,7 +5,6 @@ def mask_account_card(info: str) -> str:
     """Маскирует номер карты или счета в зависимости
     от типа входных данных."""
 
-
     parts = info.split()
     number = parts[-1]
     name = " ".join(parts[:-1])
